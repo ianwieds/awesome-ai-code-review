@@ -141,7 +141,7 @@ AI code review puts a model in the reviewer's seat: it reads a code change, comm
 - [Multi-MCP](https://github.com/religa/multi_mcp) - MCP server that runs code reviews and comparisons across several models for Claude Code.
 - [Qodo Skills](https://github.com/qodo-ai/qodo-skills) - Qodo's agent skills for local review and for resolving PR review comments.
 
-- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local production-hygiene MCP server with secret scanning, command firewall, mutation scoring and flaky-test detection.
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local MCP server for secret scanning, command firewall and test-quality gates.
 ## Benchmarks and research
 
 - [AACR-Bench](https://github.com/alibaba/aacr-bench) - Alibaba's multi-language benchmark for repository-level automated code review.
