@@ -34,6 +34,7 @@ AI code review puts a model in the reviewer's seat: it reads a code change, comm
 - [Baz](https://baz.co) - Code review platform that comments on pull requests and walks reviewers through the change.
 - [Bito AI Code Review Agent](https://bito.ai/product/ai-code-review-agent/) - Reviews GitHub, GitLab and Bitbucket pull requests with cross-repo dependency context.
 - [Codacy AI Reviewer](https://www.codacy.com/ai-reviewer) - Pairs Codacy's static analysis with an LLM to flag logic, security and test gaps in each PR.
+- [CodeGuard Reviews](https://codeguard.hobbyhood.app/) - Reviews GitHub pull requests on demand or automatically with your own model key.
 - [CodeRabbit](https://www.coderabbit.ai) - Reviews pull requests line by line, summarizes the change and answers questions in the thread.
 - [cubic](https://www.cubic.dev) - PR reviewer that turns a team's past review comments into rules it checks on every change.
 - [Cursor Bugbot](https://cursor.com/bugbot) - Cursor's pull request reviewer tuned to find logic bugs with few false positives.
