@@ -81,6 +81,7 @@ AI code review puts a model in the reviewer's seat: it reads a code change, comm
 - [PR-AF](https://github.com/Agent-Field/pr-af) - Plans a review per PR and spawns focused reviewer agents, built on AgentField.
 - [Proval](https://github.com/seoes/proval) - Self-hosted review agent for GitLab, Forgejo and GitHub with local model support.
 - [Reviewflow](https://github.com/DGouron/review-flow) - Webhook server that has Claude Code review GitLab MRs and GitHub PRs and follow up on fixes.
+- [ReviewRouter](https://github.com/777genius/review-router-ai) - Reviews GitHub and GitLab changes in CI with supported AI providers.
 - [Sashiko](https://github.com/sashiko-dev/sashiko) - Agentic review of Linux kernel patches, run on a local checkout or a mailing list.
 - [Serge](https://github.com/huggingface/serge) - Hugging Face's pull request reviewer that works with any OpenAI-compatible LLM.
 - [Shippie](https://github.com/mattzcarey/shippie) - Extendable review and QA agent that runs in CI or from the terminal.
